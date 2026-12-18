@@ -21,6 +21,8 @@ research-paper-writing/
 ├── README.md
 ├── CHANGELOG.md
 ├── NOTICE.md
+├── LICENSE
+├── LICENSE-CODE
 ├── references/       # core writing, evidence, methods, figures, integrity, and submission guidance
 ├── workflows/        # planning, drafting, revision, review, submission, rebuttal
 ├── profiles/         # optional genre- and field-specific guidance
@@ -78,6 +80,13 @@ The validator checks required files, skill frontmatter, folder/name consistency,
 ## Sources
 
 The source register contains peer-reviewed research, scholarly books, reporting standards, publication policies, and selected university research-writing resources. The source-to-guidance map explains how these materials inform the skill and where their scope is limited.
+
+## License
+
+- Original documentation and other original non-code materials in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).
+- Source code and workflow/configuration code in `scripts/` and `.github/workflows/` are licensed under the [MIT License](LICENSE-CODE).
+
+These licenses apply only to material the project has the right to license. Third-party works cited or linked in the bibliography are not relicensed by this repository; their respective rights and terms remain in force. See [NOTICE.md](NOTICE.md) for attribution and scope details.
 
 ## Status
 
