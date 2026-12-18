@@ -27,6 +27,15 @@ REQUIRED = [
     "profiles/theoretical-work.md",
     "sources/bibliography.md", "sources/source-to-guidance.md",
     "tests/acceptance-cases.md",
+    "checklists/planning.md", "checklists/claims-and-citations.md",
+    "checklists/figures-and-results.md", "checklists/section-review.md",
+    "checklists/pre-submission.md",
+    "examples/abstract-skeleton.md", "examples/claim-calibration.md",
+    "examples/paragraph-revision.md", "examples/review-report-template.md",
+    "CHANGELOG.md", "NOTICE.md", "LICENSE", "LICENSE-CODE", "VALIDATION.txt",
+    "assets/README.md", "assets/brand.png", "assets/logo-512.png",
+    "assets/logo-256.png", "assets/logo-128.png",
+    "assets/theme.jpg", "assets/social-preview.jpg",
 ]
 errors = []
 for item in REQUIRED:
@@ -56,6 +65,25 @@ if skill.exists():
                     errors.append("Skill name violates Agent Skills naming constraints")
             if not desc or not desc.group(1).strip():
                 errors.append("Frontmatter missing non-empty description")
+            elif len(desc.group(1).strip()) > 1024:
+                errors.append("Frontmatter description exceeds 1024 characters")
+            version = re.search(r'(?m)^\s*version:\s*"?([^"\s]+)"?\s*$', fm)
+            if not version:
+                errors.append("Frontmatter missing metadata.version")
+            else:
+                expected = version.group(1)
+                readme = ROOT / "README.md"
+                if readme.exists() and f"Version `{expected}`" not in readme.read_text(encoding="utf-8"):
+                    errors.append(f"README.md does not state Version `{expected}`")
+                changelog = ROOT / "CHANGELOG.md"
+                if changelog.exists() and not re.search(
+                    rf"(?m)^## {re.escape(expected)}\b", changelog.read_text(encoding="utf-8")
+                ):
+                    errors.append(f"CHANGELOG.md has no ## {expected} entry")
+
+social = ROOT / "assets/social-preview.jpg"
+if social.exists() and social.stat().st_size >= 1_000_000:
+    errors.append("assets/social-preview.jpg must stay under the 1 MB GitHub limit")
 
 link_re = re.compile(r"!??\[[^\]]*\]\(([^)]+)\)")
 for md in ROOT.rglob("*.md"):
@@ -87,4 +115,4 @@ print("VALIDATION PASSED")
 print(f"Skill: {ROOT.name}")
 print(f"Markdown files: {md_count}")
 print(f"Required files checked: {len(REQUIRED)}")
-print("Frontmatter and internal Markdown links: OK")
+print("Frontmatter, version consistency, assets, and internal Markdown links: OK")

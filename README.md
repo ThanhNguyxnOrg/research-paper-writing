@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/theme.jpg" alt="Research Paper Writing — Write Better. Research Deeper." width="100%" />
+</p>
+
 # Research Paper Writing
 
 An evidence-grounded Agent Skill for planning, drafting, revising, reviewing, and preparing scholarly research papers.
@@ -31,6 +35,7 @@ research-paper-writing/
 ├── sources/          # bibliography and source-to-guidance map
 ├── tests/            # behavioral acceptance cases
 ├── scripts/          # local validation
+├── assets/           # logo, theme banner, and social preview
 └── .github/workflows/ # automatic validation on push and pull request
 ```
 
@@ -75,7 +80,7 @@ Run:
 python scripts/validate_skill.py
 ```
 
-The validator checks required files, skill frontmatter, folder/name consistency, and internal Markdown links. GitHub Actions runs it on pushes and pull requests. It does not prove scientific correctness or behavior across every agent.
+The validator checks required files (including checklists, examples, and brand assets), skill frontmatter and description length, folder/name consistency, version consistency across `SKILL.md`, this README, and `CHANGELOG.md`, the social-preview size limit, and internal Markdown links. GitHub Actions runs it on pushes and pull requests. It does not prove scientific correctness or behavior across every agent.
 
 ## Sources
 
@@ -90,4 +95,4 @@ These licenses apply only to material the project has the right to license. Thir
 
 ## Status
 
-Version `0.2.1`. This is a maintainable research-writing skill, not a universal style template. Field guidance and venue policies must be checked against current authoritative instructions when used.
+Version `0.2.2`. This is a maintainable research-writing skill, not a universal style template. Field guidance and venue policies must be checked against current authoritative instructions when used.

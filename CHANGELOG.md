@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2 — 2026-12-18 — Brand assets and stronger validation
+
+- Added `assets/` with the transparent logo (`brand.png`, plus 512/256/128 px sizes), theme banner (`theme.jpg`), and a 1280x640 social preview (`social-preview.jpg`, under 1 MB) for GitHub Settings.
+- Show the theme banner at the top of the README and document the assets folder.
+- Strengthened the validator: it now also requires checklists, examples, license/notice files, and brand assets; checks description length, version consistency across `SKILL.md`, `README.md`, and this changelog, and the social-preview size limit.
+
 ## 0.2.1 — Refresh standards and automate validation
 
 - Updated randomized-trial reporting from CONSORT 2010 to CONSORT 2025 and added SPIRIT 2025 for trial protocols.
