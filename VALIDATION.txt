@@ -1,0 +1,19 @@
+Automated validation
+
+Workflow: .github/workflows/validate-skill.yml
+Triggers: every push, every pull request, and manual workflow dispatch
+Command: python scripts/validate_skill.py
+
+The validator checks:
+- Required repository and skill files
+- Agent Skill YAML frontmatter and folder/name consistency
+- Internal Markdown links
+- Expected repository structure
+
+The latest workflow run on the current main branch is the authoritative validation result. See the repository's Actions tab.
+
+Validation limits:
+- A passing structural check does not prove scientific correctness or writing quality.
+- It does not independently verify every external URL, DOI, or bibliographic record.
+- It does not benchmark behavior across different AI agents.
+- Manual behavior scenarios are documented in tests/acceptance-cases.md.

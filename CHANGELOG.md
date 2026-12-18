@@ -1,0 +1,27 @@
+# Changelog
+
+## 0.2.1 — Refresh standards and automate validation
+
+- Updated randomized-trial reporting from CONSORT 2010 to CONSORT 2025 and added SPIRIT 2025 for trial protocols.
+- Replaced the archived NeurIPS 2021 checklist reference with the current checklist guidance and 2026 Main Track Handbook.
+- Refreshed ICMJE references to its January 2026 Recommendations.
+- Added peer-reviewed resources on scientific writing, publication, and peer review.
+- Added acceptance cases for current reporting standards.
+- Added GitHub Actions validation on pushes and pull requests.
+
+## 0.2.0 — Restore and formalize profiles
+
+- Restored the profile system as optional research-type and field-specific guidance.
+- Added profiles for ML conferences, computing systems, empirical research, qualitative research, systematic reviews, and theoretical work.
+- Integrated profile selection and precedence rules into `SKILL.md`.
+- Expanded the source register with institutional research-writing resources from multiple universities.
+- Added acceptance cases for profile selection and updated the structural validator.
+
+## 0.1.0 — Initial foundation
+
+- Added Agent Skills-compatible `SKILL.md` for research-paper writing.
+- Added source-grounded references for argument structure, academic language, citations, figures, methods, statistics, reproducibility, research integrity, AI use, and submission.
+- Added task workflows for planning, drafting, revising, reviewing, submission, and reviewer responses.
+- Added operational checklists and neutral, placeholder-based examples.
+- Added bibliography and source-to-guidance traceability.
+- Added a local validator for required files and internal links.
