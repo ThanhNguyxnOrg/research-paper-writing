@@ -56,7 +56,15 @@ Do not load all profiles for every task. Use the smallest set that matches the m
 
 ## Use as an Agent Skill
 
-The repository root is itself a skill directory because it contains `SKILL.md` with Agent Skills-compatible YAML frontmatter. ```bash
+The repository root is itself a skill directory because it contains `SKILL.md` with Agent Skills-compatible YAML frontmatter. Install it with:
+
+```bash
+npx research-paper-writing
+```
+
+Or clone it directly:
+
+```bash
 git clone https://github.com/ThanhNguyxnOrg/research-paper-writing .claude/skills/research-paper-writing
 # or for Codex
 git clone https://github.com/ThanhNguyxnOrg/research-paper-writing .agents/skills/research-paper-writing
