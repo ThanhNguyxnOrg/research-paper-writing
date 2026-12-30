@@ -31,3 +31,14 @@
 - Added operational checklists and neutral, placeholder-based examples.
 - Added bibliography and source-to-guidance traceability.
 - Added a local validator for required files and internal links.
+
+## [0.2.3] - 2026-12-30
+
+### Bug Fixes and Performance
+
+- accept bracketed changelog headings in validator (#6) ([20629f1](https://github.com/ThanhNguyxnOrg/research-paper-writing/commit/20629f1e3e5e2aa2bb6fc7a688764694caaf37d0))
+
+### Other changes
+
+- fix(ci): disable Node version file, cache, and install for publish (#5) ([05ec3c3](https://github.com/ThanhNguyxnOrg/research-paper-writing/commit/05ec3c3a91d517f79eafdfb242a182710670a3b5))
+

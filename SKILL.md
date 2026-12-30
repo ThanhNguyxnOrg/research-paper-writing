@@ -2,7 +2,7 @@
 name: research-paper-writing
 description: Evidence-grounded skill for planning, drafting, revising, reviewing, and preparing scholarly research papers. Use for research manuscripts, abstracts, introductions, related work, methods, results, discussion, figures, tables, citations, peer-review responses, and submission preparation.
 metadata:
-  version: "0.2.2"
+  version: "0.2.3"
   category: academic-writing
 ---
 
