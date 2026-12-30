@@ -19,5 +19,8 @@ jobs:
     with:
       verify_command: npm run verify
       ref: ${{ inputs.tag || github.ref }}
+      node_version_file: ''
+      cache: ''
+      install_command: ''
     secrets:
       NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
