@@ -22,5 +22,3 @@ jobs:
       node_version_file: ''
       cache: ''
       install_command: ''
-    secrets:
-      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
