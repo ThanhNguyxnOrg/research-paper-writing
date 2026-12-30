@@ -56,7 +56,21 @@ Do not load all profiles for every task. Use the smallest set that matches the m
 
 ## Use as an Agent Skill
 
-The repository root is itself a skill directory because it contains `SKILL.md` with Agent Skills-compatible YAML frontmatter. Place or clone it into the skill-discovery directory supported by your agent, then start a new session or reload skills as required.
+The repository root is itself a skill directory because it contains `SKILL.md` with Agent Skills-compatible YAML frontmatter. Install it with:
+
+```bash
+npx @thanhnguyxn/research-paper-writing
+```
+
+Or clone it directly:
+
+```bash
+git clone https://github.com/ThanhNguyxnOrg/research-paper-writing .claude/skills/research-paper-writing
+# or for Codex
+git clone https://github.com/ThanhNguyxnOrg/research-paper-writing .agents/skills/research-paper-writing
+```
+
+Place or clone it into the skill-discovery directory supported by your agent, then start a new session or reload skills as required.
 
 The format follows the [Agent Skills specification](https://agentskills.io/specification). Common layouts include:
 
