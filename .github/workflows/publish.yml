@@ -25,6 +25,7 @@ jobs:
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org
+      - run: npm install -g npm@12.2.3
       - run: npm run verify
       - if: ${{ github.event_name == 'release' }}
         run: npm publish --provenance --access public --tag latest
