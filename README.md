@@ -59,7 +59,7 @@ Do not load all profiles for every task. Use the smallest set that matches the m
 The repository root is itself a skill directory because it contains `SKILL.md` with Agent Skills-compatible YAML frontmatter. Install it with:
 
 ```bash
-npx research-paper-writing
+npx @thanhnguyxn/research-paper-writing
 ```
 
 Or clone it directly:
