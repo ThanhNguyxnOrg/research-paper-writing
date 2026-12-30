@@ -111,4 +111,4 @@ These licenses apply only to material the project has the right to license. Thir
 
 ## Status
 
-Version `0.2.2`. This is a maintainable research-writing skill, not a universal style template. Field guidance and venue policies must be checked against current authoritative instructions when used.
+Version `0.2.3`. This is a maintainable research-writing skill, not a universal style template. Field guidance and venue policies must be checked against current authoritative instructions when used.
