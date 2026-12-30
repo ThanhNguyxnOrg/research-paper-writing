@@ -77,7 +77,7 @@ if skill.exists():
                     errors.append(f"README.md does not state Version `{expected}`")
                 changelog = ROOT / "CHANGELOG.md"
                 if changelog.exists() and not re.search(
-                    rf"(?m)^## {re.escape(expected)}\b", changelog.read_text(encoding="utf-8")
+                    rf"(?m)^## \[?{re.escape(expected)}\]?\b", changelog.read_text(encoding="utf-8")
                 ):
                     errors.append(f"CHANGELOG.md has no ## {expected} entry")
 
