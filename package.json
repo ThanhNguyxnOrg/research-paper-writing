@@ -1,1 +1,41 @@
-{"name":"@thanhnguyxn/research-paper-writing","version":"0.2.2","bin":{"research-paper-writing":"bin/install.js"},"files":["SKILL.md","README.md","references","workflows","profiles","checklists","examples","sources","bin"]}
+{
+  "name": "@thanhnguyxn/research-paper-writing",
+  "version": "0.2.2",
+  "description": "Evidence-grounded Agent Skill for planning, drafting, revising, reviewing, and preparing scholarly research papers.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThanhNguyxnOrg/research-paper-writing.git"
+  },
+  "homepage": "https://github.com/ThanhNguyxnOrg/research-paper-writing#readme",
+  "bugs": {
+    "url": "https://github.com/ThanhNguyxnOrg/research-paper-writing/issues"
+  },
+  "bin": {
+    "research-paper-writing": "bin/install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "CHANGELOG.md",
+    "NOTICE.md",
+    "LICENSE",
+    "LICENSE-CODE",
+    "references",
+    "workflows",
+    "profiles",
+    "checklists",
+    "examples",
+    "sources",
+    "assets",
+    "bin"
+  ],
+  "scripts": {
+    "verify": "python3 scripts/validate_skill.py && npm pack --dry-run"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
