@@ -10,15 +10,20 @@ on:
         required: true
         type: string
 
+permissions:
+  contents: read
+  id-token: write
+
 jobs:
   publish:
-    permissions:
-      contents: read
-      id-token: write
-    uses: ThanhNguyxnOrg/.github/.github/workflows/publish-npm.yml@ci-v1
-    with:
-      verify_command: npm run verify
-      ref: ${{ inputs.tag || github.ref }}
-      node_version_file: ''
-      cache: ''
-      install_command: ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - run: npm run verify
+      - run: npm publish --access public --tag latest
