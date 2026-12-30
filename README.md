@@ -60,6 +60,8 @@ The repository root is itself a skill directory because it contains `SKILL.md` w
 
 ```bash
 npx @thanhnguyxn/research-paper-writing
+# or for Codex
+npx @thanhnguyxn/research-paper-writing codex
 ```
 
 Or clone it directly:
